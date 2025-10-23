@@ -1,0 +1,106 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+  margin: 0;
+  padding: 20px;
+}
+h1 {
+  text-align: center;
+  color: #60a5fa;
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px rgba(96,165,250,0.4);
+}
+.container {
+  max-width: 850px;
+  margin: 0 auto;
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.5);
+  transition: background 0.3s ease;
+}
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+button {
+  background: linear-gradient(90deg, #3b82f6, #2563eb);
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  width: 160px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+}
+button.clear {
+  background: linear-gradient(90deg, #ef4444, #b91c1c);
+}
+button.clear:hover {
+  background: linear-gradient(90deg, #dc2626, #991b1b);
+}
+input {
+  padding: 8px;
+  margin: 5px 0 10px 0;
+  width: 98%;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+label {
+  display: block;
+  font-weight: 500;
+  color: #cbd5e1;
+}
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 30px;
+}
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  min-width: 230px;
+  transition: all 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 25px rgba(59,130,246,0.4);
+}
+.servidor { border-top: 4px solid #3b82f6; }
+.cliente { border-top: 4px solid #f59e0b; }
+.ordem { border-top: 4px solid #10b981; }
+h3 {
+  margin-top: 0;
+  color: #93c5fd;
+}
+p { margin: 6px 0; }
+.highlight {
+  font-weight: bold;
+  color: #f1f5f9;
+}
+.input-group {
+  margin-bottom: 15px;
+  background: #0f172a;
+  border: 1px solid #334155;
+  padding: 10px;
+  border-radius: 10px;
+}
+h4 {
+  color: #38bdf8;
+  margin-bottom: 8px;
+}

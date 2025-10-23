@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Sincronização Distribuída Dinâmica</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🕒 Sincronização Distribuída Dinâmica</h1>
+
+<div class="container">
+    <div class="buttons">
+        <button onclick="criarServidor()">Criar Servidor</button>
+        <button onclick="criarCliente()">Criar Cliente</button>
+        <button onclick="sincronizar()">Sincronizar</button>
+        <button class="clear" onclick="limparTudo()">🧹 Limpar Tudo</button>
+    </div>
+
+    <div id="servidorInputs"></div>
+    <div id="clientesInputs"></div>
+</div>
+
+<div class="cards" id="saida"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
